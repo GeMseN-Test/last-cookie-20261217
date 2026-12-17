@@ -20,6 +20,7 @@ def main() -> None:
     assert "\n" not in LINE and "\r" not in LINE
     assert LINE.strip() == LINE
     os.makedirs("/output", exist_ok=True)
+    # No trailing newline: the judge reads exactly this one line.
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(LINE)
 
