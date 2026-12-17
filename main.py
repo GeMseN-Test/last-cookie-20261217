@@ -14,7 +14,8 @@ LINE = (
 
 
 def main() -> None:
-    # Gate: UTF-8, 1-120 characters, exactly one line.
+    # Gate: UTF-8, 1-120 characters, exactly one line, no padding.
+    # The line runs 111 characters, inside the gate with room to spare.
     assert 1 <= len(LINE) <= 120, len(LINE)
     assert "\n" not in LINE and "\r" not in LINE
     assert LINE.strip() == LINE
